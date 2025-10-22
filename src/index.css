@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Smooth scroll & focus outline */
+html { scroll-behavior: smooth; }
+:focus-visible { outline: 3px solid theme('colors.brand.400'); outline-offset: 2px; }
+
+/* Layout helpers */
+.container-fix { @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8; }
+
+/* Section spacing (used selectively; some sections override) */
+.section { @apply py-16 sm:py-20; }
+
+/* Card aesthetic */
+.glass { @apply bg-white/80 backdrop-blur border border-black/5 shadow-soft rounded-2xl; }
